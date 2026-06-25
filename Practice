@@ -4,3 +4,11 @@
       "email" : "abcd@gmail.com",
         "status" : "inactive"
     }
+
+{
+"name": "Jag",
+      "gender": "male",
+      "email" : "abcdefgh@gmail.com",
+        "status" : "active"
+    }
+
